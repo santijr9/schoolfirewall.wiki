@@ -30,7 +30,7 @@ INSTRUCCIONES DE IMPLANTACIÓN
 
 2. Activar enrutamiento
 
-	echo 1 > /proc/sys/net/ipv4/ip_forward
+        echo 1 > /proc/sys/net/ipv4/ip_forward
 
 Esta activación se borra cuando se apaga el equipo, ya que el directorio /proc está en memoria. Para que dicha activación permanezca lo habitual es definirla en el fichero /etc/sysctl.conf, asegurándonos de que exista una línea como:
 
